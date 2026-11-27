@@ -42,4 +42,5 @@ RUN apt-get update && \
 
 # Copy your script and Keras model into the container
 COPY ex.py my_model.h5 ./ 
-
+# Run using the virtual environment (venv)
+CMD ["/opt/venv/bin/python3", "ex.py"]
